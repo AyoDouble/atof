@@ -124,6 +124,19 @@ h2 { margin-bottom: 0; font-size: clamp(38px, 4vw, 54px); line-height: 1.14; }
 .founder-copy .founder-signature { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--navy); font-family: var(--serif); font-size: 15px; }
 .founder-signature span { color: var(--muted); font-family: var(--sans); font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 
+.board-section { background: var(--white); }
+.board-heading { max-width: 700px; margin-bottom: 36px; }
+.board-heading > p:last-child { max-width: 520px; margin: 17px 0 0; color: var(--muted); font-size: 13px; }
+.board-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.board-member-card { display: grid; grid-template-columns: minmax(0, .72fr) minmax(0, 1fr); align-items: stretch; border: 1px solid var(--line); background: var(--paper); }
+.board-member-portrait { width: 100%; min-width: 0; align-self: center; overflow: hidden; aspect-ratio: 4 / 5; background: #e5e1d7; }
+.board-member-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 28%; }
+.board-member-copy { min-width: 0; align-self: center; padding: 24px 22px; }
+.board-member-copy h3 { margin-bottom: 7px; color: var(--navy); font-family: var(--serif); font-size: 20px; font-weight: 600; line-height: 1.35; }
+.board-member-title { margin-bottom: 16px; color: #9b7118; font-size: 9px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.board-member-copy > p:not(.board-member-title) { margin-bottom: 12px; color: var(--muted); font-size: 11px; line-height: 1.75; }
+.board-member-copy > p:last-child { margin-bottom: 0; }
+
 .testimonies-section { background: var(--white); }
 .testimony-heading { margin-bottom: 38px; }
 .testimony-carousel { padding: 18px; border: 1px solid #e6e1d7; background: var(--white); }
@@ -324,6 +337,9 @@ h2 { margin-bottom: 0; font-size: clamp(38px, 4vw, 54px); line-height: 1.14; }
   .founder-grid { grid-template-columns: 1fr; gap: 29px; }
   .founder-portrait { min-height: 360px; }
   .founder-portrait img { height: min(112vw, 460px); }
+  .board-grid { grid-template-columns: 1fr; gap: 16px; }
+  .board-member-card { grid-template-columns: minmax(0, .65fr) minmax(0, 1fr); }
+  .board-member-copy { padding: 22px; }
   .testimony-heading { margin-bottom: 25px; }
   .testimony-carousel { padding: 10px; }
   .testimony-card { grid-template-columns: 34px minmax(0, 1fr); gap: 0 12px; padding: 27px 20px; }
@@ -368,6 +384,9 @@ h2 { margin-bottom: 0; font-size: clamp(38px, 4vw, 54px); line-height: 1.14; }
   .footer-contact { grid-column: 1 / -1; justify-items: start; }
 }
 @media (max-width: 410px) {
+  .board-member-copy { padding: 18px 14px; }
+  .board-member-copy h3 { font-size: 18px; }
+  .board-member-copy > p:not(.board-member-title) { font-size: 10px; }
   .container { width: calc(100% - 30px); }
   .hero-actions { align-items: flex-start; flex-direction: column; gap: 16px; }
   .student-card { grid-template-columns: .68fr 1fr; }
